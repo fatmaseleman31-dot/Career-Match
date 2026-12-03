@@ -99,8 +99,8 @@ Team Name: The Square
 - Fatma Seleman Farag — Team Leader
 - Rawan Abd El Fatah Saad
 - Sama Ashraf Ali Elnagar
-- https://www.figma.com/design/VfcBW8lQgVMuHy1P17NDPH/career-match?node-id=0-1&t=IxCF5pMWrw9knWxf-1
 - Rawan Hassan Eldemerdash
+- https://www.figma.com/design/VfcBW8lQgVMuHy1P17NDPH/career-match?node-id=0-1&t=IxCF5pMWrw9knWxf-1
 
 
 
