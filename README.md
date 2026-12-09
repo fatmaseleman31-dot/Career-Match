@@ -96,10 +96,19 @@ Team Delivery	Complete at least 90% of planned tasks by their agreed deadlines.	
 
 
 Team Name: The Square
-- Fatma Seleman Farag — Team Leader
-- Rawan Abd El Fatah Saad
-- Sama Ashraf Ali Elnagar
-- Rawan Hassan Eldemerdash
+- Fatma Seleman Farag — Team Leader( يرسم Wireframe وUI لشاشة Education Analysis.
+يرسم شاشة Edit Education (الفورم).
+يرسم شاشة المنيو الرئيسية (الشجرة) ويظبط التنقل بين الشاشات.) 
+- Rawan Abd El Fatah Saad( يرسم Wireframe وUI لشاشة Skill Gap Analysis.
+يرسم شاشة اختيار الـ role (Role Picker).) 
+- Sama Ashraf Ali Elnagar( يرسم Wireframe وUI لشاشة الـ Roadmap بالمراحل.
+يرسم شاشة Phase Detail (المهام والـ resources)
+- Rawan Hassan Eldemerdash( يرسم Wireframe وUI لشاشة Career Roadmap.
+يصمم اختيار المسار الوظيفي (Data Analyst وBI وData Scientist) 
+- Menna Allah Mohamed Abdelaziz( يرسم Wireframe وUI لشاشة المقابلة (الـ mic والـ timer والأسئلة).
+يرسم شاشة Answer Feedback (الدرجة وSTAR)
+- Samiha Shawqi Muhammad Zahir( يرسم Wireframe وUI لشاشة تحسين الـ CV (الـ score والاقتراحات).
+يرسم شاشة Upload CV) 
 - https://www.figma.com/design/VfcBW8lQgVMuHy1P17NDPH/career-match?node-id=0-1&t=IxCF5pMWrw9knWxf-1
 
 
